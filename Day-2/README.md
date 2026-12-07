@@ -1,10 +1,4 @@
-# Day 2 Assignment – Four Questions Separately
-
-Each question has its own beginner-friendly Python file and a separate output/example-output text file.
-
-## Files
-
-- `question1.py` – creates and labels five fictional tickets. Its output is fixed.
+ `question1.py` – creates and labels five fictional tickets. Its output is fixed.
 - `question2.py` – compares zero-shot and few-shot prompts using the same five tickets and Ollama model. Saves `question2_results.json`.
 - `question3.py` – asks Ollama for JSON for all five tickets and checks each response. Saves `question3_results.json`.
 - `question4.py` – combines the actual prompts and scores into `question4_final_report.txt`.
