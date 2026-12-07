@@ -1,0 +1,21 @@
+DAY 2 ASSIGNMENT - FINAL REPORT
+
+1. ZERO-SHOT PROMPT
+[The zero-shot prompt used in Question 2]
+
+2. FEW-SHOT PROMPT
+[The few-shot prompt used in Question 2]
+
+3. ROUTING SCORES
+Zero-shot score: (read from your actual Question 2 run)
+Few-shot score: (read from your actual Question 2 run)
+
+4. JSON VALIDITY SCORE
+Valid JSON responses: (counted from your actual Question 3 run)/5
+
+5. LIMITATION
+The model may misunderstand unclear tickets or choose the wrong category.
+The test uses only five fictional tickets, so it may not represent real
+customer support performance.
+
+NOTE: Run question2.py and question3.py first, then question4.py.

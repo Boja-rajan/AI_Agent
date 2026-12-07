@@ -1,0 +1,20 @@
+ZERO-SHOT RESULTS
+TICKET-01 | Expected: billing | Predicted: billing | Correct: True
+TICKET-02 | Expected: bug_report | Predicted: bug_report | Correct: True
+TICKET-03 | Expected: account_access | Predicted: account_access | Correct: True
+TICKET-04 | Expected: technical_support | Predicted: technical_support | Correct: True
+TICKET-05 | Expected: feature_request | Predicted: feature_request | Correct: True
+
+FEW-SHOT RESULTS
+TICKET-01 | Expected: billing | Predicted: billing | Correct: True
+TICKET-02 | Expected: bug_report | Predicted: bug_report | Correct: True
+TICKET-03 | Expected: account_access | Predicted: account_access | Correct: True
+TICKET-04 | Expected: technical_support | Predicted: technical_support | Correct: True
+TICKET-05 | Expected: feature_request | Predicted: feature_request | Correct: True
+
+ROUTING SCORES
+Zero-shot: 5 / 5
+Few-shot: 5 / 5
+
+NOTE: This is an illustrative example only. Your real predictions and scores
+may be different. Run question2.py to get your actual Ollama results.

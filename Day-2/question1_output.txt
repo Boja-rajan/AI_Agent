@@ -1,0 +1,22 @@
+FIVE SUPPORT TICKETS AND THEIR LABELS
+-------------------------------------
+
+Ticket ID: TICKET-01
+Ticket: I was charged twice for my subscription.
+Correct label: billing
+
+Ticket ID: TICKET-02
+Ticket: The app crashes when I click the upload button.
+Correct label: bug_report
+
+Ticket ID: TICKET-03
+Ticket: I forgot my password and cannot log in.
+Correct label: account_access
+
+Ticket ID: TICKET-04
+Ticket: The website is very slow and shows a timeout.
+Correct label: technical_support
+
+Ticket ID: TICKET-05
+Ticket: Please add a dark mode option.
+Correct label: feature_request

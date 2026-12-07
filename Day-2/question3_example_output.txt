@@ -1,0 +1,19 @@
+TICKET-01 | Valid JSON: True
+{"ticket_id":"TICKET-01","category":"billing","priority":"medium","summary":"Customer was charged twice."}
+
+TICKET-02 | Valid JSON: True
+{"ticket_id":"TICKET-02","category":"bug_report","priority":"high","summary":"App crashes during upload."}
+
+TICKET-03 | Valid JSON: True
+{"ticket_id":"TICKET-03","category":"account_access","priority":"medium","summary":"Customer cannot log in."}
+
+TICKET-04 | Valid JSON: True
+{"ticket_id":"TICKET-04","category":"technical_support","priority":"medium","summary":"Website is slow and times out."}
+
+TICKET-05 | Valid JSON: True
+{"ticket_id":"TICKET-05","category":"feature_request","priority":"low","summary":"Customer requests dark mode."}
+
+Valid JSON responses: 5 / 5
+
+NOTE: This is an illustrative example only. Run question3.py for actual
+responses and validation results from your Ollama model.
