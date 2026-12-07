@@ -20,13 +20,16 @@ AI_Agent/
 │       ├── ollama_output.txt
 │       └── ollama_windows_powershell
 │
-├── Day-02/
+├── Day-2/
 │   ├── README.md
-│   ├── test_tickets.csv
-│   ├── prompts.md
-│   ├── zero_shot_results.csv
-│   ├── few_shot_results.csv
-│   └── json_results.json
+│   ├── question1.py
+│   ├── question1_output.txt
+│   ├── question2.py
+│   ├── question2_example_output.txt
+│   ├── question3.py
+│   ├── question3_example_output.txt
+│   ├── question4.py
+│   └── question4_example_output.txt
 │
 └── README.md
 
@@ -51,19 +54,17 @@ pip install groq requests
 
 2. Groq API Setup
 
-Create a Groq API key:
+1. Create a Groq API key from "Groq Console" (https://console.groq.com/).
 
-https://console.groq.com/
-
-Configure the API key:
+2. Configure the API key in PowerShell:
 
 $env:GROQ_API_KEY="your_api_key"
 
-Navigate to the Groq folder:
+3. Navigate to the Groq folder:
 
 cd Day-01/groq
 
-Run the programs:
+4. Run the Python programs individually:
 
 python 1.groq_demo.py
 python 2.groq_msg_response.py
@@ -72,23 +73,21 @@ python 4.groq.request_api.py
 
 3. Ollama Setup
 
-Download Ollama:
+1. Download and install Ollama from "Ollama Official Website" (https://ollama.com/download).
 
-https://ollama.com/download
-
-Download the Llama 3 model:
+2. Download the Llama 3 model:
 
 ollama pull llama3
 
-Run the model:
+3. Run the model:
 
 ollama run llama3
 
-Example prompt:
+4. Example prompt:
 
 Explain Artificial Intelligence in simple words.
 
-Exit Ollama:
+5. Exit Ollama:
 
 /bye
 
@@ -96,11 +95,23 @@ Exit Ollama:
 
 DAY-02: Support Ticket Classification
 
-1. Navigate to Day-02
+1. Python Environment Setup
 
-cd Day-02
+Navigate to the repository root if you are currently inside the Day-01 folder:
 
-2. Install Required Package
+cd ../..
+
+Navigate to Day-2:
+
+cd Day-2
+
+Activate the existing virtual environment:
+
+..\ .venv\Scripts\Activate.ps1
+
+2. Install Required Package & Configure API Key
+
+Install the Groq package if it is not already installed:
 
 pip install groq
 
@@ -108,34 +119,26 @@ Configure the API key:
 
 $env:GROQ_API_KEY="your_api_key"
 
-3. Input Dataset
+3. Run Python Programs
 
-File:
+Execute the four Python programs individually:
 
-test_tickets.csv
+python question1.py
+python question2.py
+python question3.py
+python question4.py
 
-4. Prompt Instructions
+4. Programs and Output Files
 
-File:
+Python Script| Description| Output File
+"question1.py"| Creates and labels five fictional support tickets| "question1_output.txt"
+"question2.py"| Performs Zero-Shot support ticket classification| "question2_example_output.txt"
+"question3.py"| Performs Few-Shot support ticket classification| "question3_example_output.txt"
+"question4.py"| Generates structured JSON support ticket classification| "question4_example_output.txt"
 
-prompts.md
+5. View Results
 
-5. Generated Results
+- ".txt" files – View using VS Code or any text editor.
+- ".py" files – View and execute using Python.
+- "README.md" – View directly on GitHub or VS Code.
 
-Zero-Shot Classification
-
-zero_shot_results.csv
-
-Few-Shot Classification
-
-few_shot_results.csv
-
-JSON Classification
-
-json_results.json
-
-6. View Results
-
-- CSV files – Microsoft Excel or VS Code.
-- JSON file – VS Code or any text editor.
-- Markdown file – GitHub or VS Code.
