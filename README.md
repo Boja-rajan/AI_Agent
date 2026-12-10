@@ -34,6 +34,9 @@ AI_Agent/
 ├── Day-3/
 │   └── R-A-G.ipynb
 │
+├── Day-4/
+│   └── Tool-calling--MCP.ipynb
+│
 └── README.md
 
 ---
@@ -175,6 +178,36 @@ R-A-G.ipynb| Retrieval-Augmented Generation (RAG) practical assignment
 
 ---
 
+DAY-04: Tool Calling & Model Context Protocol (MCP)
+
+1. Notebook Environment
+
+Day-04 uses a Jupyter Notebook ("Tool-calling--MCP.ipynb") executed using Kaggle Notebooks.
+
+2. Platform
+
+"Kaggle Notebooks" (https://www.kaggle.com/code)
+
+3. Run the Notebook
+
+1. Open Kaggle Notebooks.
+2. Upload or import "Tool-calling--MCP.ipynb".
+3. Open the notebook.
+4. Execute the notebook cells.
+5. Save the completed notebook.
+
+4. Notebook File
+
+Notebook| Description
+Tool-calling--MCP.ipynb| Tool Calling and Model Context Protocol (MCP) practical assignment
+
+5. View Results
+
+- ".ipynb" file – View directly on GitHub or execute using Kaggle Notebooks.
+- Notebook outputs – View the executed cells and their results in Kaggle.
+
+---
+
 Tools & Platforms
 
 - Python
@@ -182,6 +215,8 @@ Tools & Platforms
 - Ollama
 - Llama 3
 - Retrieval-Augmented Generation (RAG)
+- Tool Calling
+- Model Context Protocol (MCP)
 - Kaggle Notebooks
 - VS Code
 - GitHub
