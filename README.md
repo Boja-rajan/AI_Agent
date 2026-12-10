@@ -31,6 +31,9 @@ AI_Agent/
 │   ├── question4.py
 │   └── question4_example_output.txt
 │
+├── Day-3/
+│   └── R-A-G.ipynb
+│
 └── README.md
 
 ---
@@ -55,7 +58,6 @@ pip install groq requests
 2. Groq API Setup
 
 1. Create a Groq API key from "Groq Console" (https://console.groq.com/).
-
 2. Configure the API key in PowerShell:
 
 $env:GROQ_API_KEY="your_api_key"
@@ -74,7 +76,6 @@ python 4.groq.request_api.py
 3. Ollama Setup
 
 1. Download and install Ollama from "Ollama Official Website" (https://ollama.com/download).
-
 2. Download the Llama 3 model:
 
 ollama pull llama3
@@ -107,7 +108,7 @@ cd Day-2
 
 Activate the existing virtual environment:
 
-..\ .venv\Scripts\Activate.ps1
+..\.venv\Scripts\Activate.ps1
 
 2. Install Required Package & Configure API Key
 
@@ -131,10 +132,10 @@ python question4.py
 4. Programs and Output Files
 
 Python Script| Description| Output File
-"question1.py"| Creates and labels five fictional support tickets| "question1_output.txt"
-"question2.py"| Performs Zero-Shot support ticket classification| "question2_example_output.txt"
-"question3.py"| Performs Few-Shot support ticket classification| "question3_example_output.txt"
-"question4.py"| Generates structured JSON support ticket classification| "question4_example_output.txt"
+question1.py| Creates and labels five fictional support tickets| question1_output.txt
+question2.py| Performs Zero-Shot support ticket classification| question2_example_output.txt
+question3.py| Performs Few-Shot support ticket classification| question3_example_output.txt
+question4.py| Generates structured JSON support ticket classification| question4_example_output.txt
 
 5. View Results
 
@@ -142,3 +143,45 @@ Python Script| Description| Output File
 - ".py" files – View and execute using Python.
 - "README.md" – View directly on GitHub or VS Code.
 
+---
+
+DAY-03: Retrieval-Augmented Generation (RAG)
+
+1. Notebook Environment
+
+Day-03 uses a Jupyter Notebook ("R-A-G.ipynb") executed using Kaggle Notebooks.
+
+2. Platform
+
+"Kaggle Notebooks" (https://www.kaggle.com/code)
+
+3. Run the Notebook
+
+1. Open Kaggle Notebooks.
+2. Upload or import "R-A-G.ipynb".
+3. Open the notebook.
+4. Execute the notebook cells.
+5. Save the completed notebook.
+
+4. Notebook File
+
+Notebook| Description
+R-A-G.ipynb| Retrieval-Augmented Generation (RAG) practical assignment
+
+5. View Results
+
+- ".ipynb" file – View directly on GitHub or execute using Kaggle Notebooks.
+- Notebook outputs – View the executed cells and their results in Kaggle.
+
+---
+
+Tools & Platforms
+
+- Python
+- Groq API
+- Ollama
+- Llama 3
+- Retrieval-Augmented Generation (RAG)
+- Kaggle Notebooks
+- VS Code
+- GitHub
