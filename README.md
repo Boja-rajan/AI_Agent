@@ -32,10 +32,15 @@ AI_Agent/
 │   └── question4_example_output.txt
 │
 ├── Day-3/
-│   └── R-A-G.ipynb
+│   ├── Assignment-5 screenshot/
+│   ├── Assignment-6 screenshot/
+│   ├── assignment_5.ipynb
+│   └── assignment_6.ipynb
 │
 ├── Day-4/
-│   └── Tool-calling--MCP.ipynb
+│   ├── Output - screenshot/
+│   ├── output (1).txt
+│   └── session-4-mcp-code.ipynb
 │
 └── README.md
 
@@ -152,28 +157,31 @@ DAY-03: Retrieval-Augmented Generation (RAG)
 
 1. Notebook Environment
 
-Day-03 uses a Jupyter Notebook ("R-A-G.ipynb") executed using Kaggle Notebooks.
+Day-03 uses two Jupyter Notebooks ("assignment_5.ipynb" and "assignment_6.ipynb") executed using Kaggle Notebooks.
 
 2. Platform
 
 "Kaggle Notebooks" (https://www.kaggle.com/code)
 
-3. Run the Notebook
+3. Run the Notebooks
 
 1. Open Kaggle Notebooks.
-2. Upload or import "R-A-G.ipynb".
-3. Open the notebook.
+2. Upload or import "assignment_5.ipynb" and "assignment_6.ipynb".
+3. Open each notebook individually.
 4. Execute the notebook cells.
-5. Save the completed notebook.
+5. Save the completed notebooks.
 
-4. Notebook File
+4. Notebook Files and Output Folders
 
-Notebook| Description
-R-A-G.ipynb| Retrieval-Augmented Generation (RAG) practical assignment
+Notebook| Description| Output Folder
+assignment_5.ipynb| Retrieval-Augmented Generation (RAG) Assignment 5| Assignment-5 screenshot
+assignment_6.ipynb| Retrieval-Augmented Generation (RAG) Assignment 6| Assignment-6 screenshot
 
 5. View Results
 
-- ".ipynb" file – View directly on GitHub or execute using Kaggle Notebooks.
+- ".ipynb" files – View directly on GitHub or execute using Kaggle Notebooks.
+- "Assignment-5 screenshot" – Contains output screenshots of Assignment 5.
+- "Assignment-6 screenshot" – Contains output screenshots of Assignment 6.
 - Notebook outputs – View the executed cells and their results in Kaggle.
 
 ---
@@ -182,7 +190,7 @@ DAY-04: Tool Calling & Model Context Protocol (MCP)
 
 1. Notebook Environment
 
-Day-04 uses a Jupyter Notebook ("Tool-calling--MCP.ipynb") executed using Kaggle Notebooks.
+Day-04 uses a Jupyter Notebook ("session-4-mcp-code.ipynb") executed using Kaggle Notebooks.
 
 2. Platform
 
@@ -191,19 +199,23 @@ Day-04 uses a Jupyter Notebook ("Tool-calling--MCP.ipynb") executed using Kaggle
 3. Run the Notebook
 
 1. Open Kaggle Notebooks.
-2. Upload or import "Tool-calling--MCP.ipynb".
+2. Upload or import "session-4-mcp-code.ipynb".
 3. Open the notebook.
 4. Execute the notebook cells.
 5. Save the completed notebook.
 
-4. Notebook File
+4. Notebook and Output Files
 
-Notebook| Description
-Tool-calling--MCP.ipynb| Tool Calling and Model Context Protocol (MCP) practical assignment
+File/Folder| Description
+session-4-mcp-code.ipynb| Tool Calling and Model Context Protocol (MCP) practical assignment
+output (1).txt| Contains the execution output of the notebook
+Output - screenshot| Contains screenshots of the execution results
 
 5. View Results
 
 - ".ipynb" file – View directly on GitHub or execute using Kaggle Notebooks.
+- "output (1).txt" – View using VS Code or any text editor.
+- "Output - screenshot" – View the execution output screenshots directly on GitHub.
 - Notebook outputs – View the executed cells and their results in Kaggle.
 
 ---
